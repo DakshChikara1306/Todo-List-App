@@ -1,0 +1,124 @@
+/* Page styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #5c6bc0, #42a5f5);
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Todo container box */
+.todo-container {
+  width: 450px;
+  margin-top: 60px;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 18px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Section heading */
+.todo-container h4 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 18px;
+}
+
+/* Input + Buttons container */
+.add-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* Input styling */
+.add-form input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1.5px solid #b5b5b5;
+  font-size: 15px;
+  outline: none;
+}
+
+/* Generic button styling */
+.add-form button {
+  padding: 12px 18px;
+  background: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+  font-size: 15px;
+}
+
+.add-form button:hover {
+  background: #4338ca;
+}
+
+/* Todo list */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Individual todo row */
+li {
+  background: #f2f5ff;
+  padding: 12px 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Completed task */
+.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Buttons next to each todo */
+.action-btns {
+  display: flex;
+  gap: 8px;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* Done or Uppercase button */
+.done-btn {
+  background: #10b981;
+  border: none;
+  padding: 7px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.done-btn:hover {
+  background: #059669;
+}
